@@ -1,0 +1,15 @@
+{
+  "module": "<moduleName>",
+  "updated": "",
+  "files": {
+    "<FileName>": {
+      "path": "",
+      "mtime": 0,
+      "lines": 0,
+      "chars": 0,
+      "summary": "",
+      "key_symbols": [],
+      "depends_on": []
+    }
+  }
+}
